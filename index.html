@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Компьютерная зависимость</title>
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        
+        .wrapper {
+            width: 100%;
+            max-width: 800px;
+            background: #fff;
+            padding: 60px 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            margin: 40px 20px;
+            border-radius: 4px;
+        }
+
+        
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #111;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        
+        .weather-section {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .weather-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .weather-frame {
+            border: none;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        
+        @media (max-width: 600px) {
+            .wrapper {
+                padding: 30px 20px;
+                margin: 0;
+            }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>Компьютерная зависимость</h1>
+
+        <p>
+            <strong>Компьютерная зависимость</strong> — это широкий термин, обозначающий навязчивое стремление использовать компьютер и проводить много времени за ним. Это состояние мешает повседневной жизни, работе и отношениям.
+        </p>
+
+        <h2>Основные симптомы</h2>
+        <ul>
+            <li>Потеря контроля над временем, проведенным за экраном.</li>
+            <li>Раздражение или агрессия при попытках ограничить доступ к ПК.</li>
+            <li>Забвение о реальных потребностях (еда, сон, гигиена).</li>
+            <li>Социальная изоляция и уход от общения с близкими.</li>
+        </ul>
+
+        <h2>Влияние на здоровье</h2>
+        <p>
+            Длительное пребывание в виртуальном пространстве приводит к ухудшению зрения, проблемам с осанкой, туннельному синдрому запястья, а также к хронической усталости и нарушениям сна.
+        </p>
+
+        
+        <div class="weather-section">
+            <div class="weather-info">
+                <h2>Погода в Шымкенте</h2>
+                <p>Актуальные данные в реальном времени:</p>
+            </div>
+            
+            
+            <iframe 
+                class="weather-frame"
+                src="https://www.meteoblue.com/ru/weather/widget/three/shymkent_kazakhstan_1518980?geoloc=fixed&nocurrent=0&noforecast=0&days=4&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&layout=light" 
+                width="460" 
+                height="590"
+                title="Погода в Шымкенте">
+            </iframe>
+        </div>
+    </div>
+
+</body>
+</html>
